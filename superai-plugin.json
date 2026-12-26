@@ -1,0 +1,30 @@
+{
+  "id": "superai-23",
+  "slug": "screenshot-to-code",
+  "name_en": "SuperAI Screenshot-to-Code",
+  "name_zh": "SuperAI 截图生成代码",
+  "version": "1.0.0",
+  "category": "developer-rpa",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "developer",
+    "frontend",
+    "ui",
+    "codegen",
+    "html",
+    "前端开发",
+    "设计稿转代码",
+    "页面生成"
+  ],
+  "summary_en": "Converts UI screenshots, wireframes, and design mockups into clean, responsive HTML, Tailwind CSS, React, or Vue code.",
+  "summary_zh": "将界面截图、线框图与设计稿一键还原为整洁响应式的 HTML/Tailwind/React/Vue 前端代码。",
+  "homepage": "https://superai.fan/plugins/screenshot-to-code",
+  "zero_trust_verified": true
+}
